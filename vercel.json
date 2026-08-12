@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/news.js": {
+      "maxDuration": 20
+    },
+    "api/target-price.js": {
+      "maxDuration": 20
+    }
+  }
+}
